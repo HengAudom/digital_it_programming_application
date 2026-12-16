@@ -10,7 +10,7 @@
  * Bump CACHE_VERSION after changing the shell file list OR replacing lesson images
  * (images are cache-first, so students would otherwise keep seeing old screenshots).
  */
-const CACHE_VERSION = 'webai-v2'; // IT Programming & AI
+const CACHE_VERSION = 'webai-v3'; // IT Programming & AI
 const SHELL_CACHE = `webai-shell-${CACHE_VERSION}`;
 const IMAGE_CACHE = `webai-images-${CACHE_VERSION}`;
 const FONT_CACHE = `webai-fonts-${CACHE_VERSION}`;
@@ -22,11 +22,11 @@ const SHELL_FILES = [
   'js/course-data.js',
   'js/app.js',
   'manifest.json',
-  'images/logo.webp',
-  'images/logo.png',
+  'images/rpitssr-logo.webp',
+  'images/rpitssr-logo.png',
   'images/cover.webp',
-  'images/icons/icon-192.png',
-  'images/icons/icon-512.png'
+  'images/icons/rpitssr-192.png',
+  'images/icons/rpitssr-512.png'
 ];
 
 self.addEventListener('install', (event) => {

@@ -9,7 +9,7 @@ window.COURSE_DATA = {
     "institutionEn": "Regional Polytechnic Institute Techo Sen Siem Reap (RPITSSR)",
     "year": "២០២៦",
     "coverImage": "images/cover.webp",
-    "logoImage": "images/logo.webp",
+    "logoImage": "images/rpitssr-logo.webp",
     "totalLessons": 10,
     "totalAppendices": 4,
     "totalPages": 74

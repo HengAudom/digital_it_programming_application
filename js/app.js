@@ -379,7 +379,7 @@
     let html = `
       <div class="sidebar-mobile-header">
         <div class="sidebar-mobile-title">
-          <img src="images/logo.webp" alt="Logo" style="width:24px; height:24px; object-fit:contain;">
+          <img src="images/rpitssr-logo.webp" alt="Logo" style="width:24px; height:24px; object-fit:contain;">
           <span>មាតិកាសៀវភៅ (${kh(coreLessons.length)} មេរៀន + ${kh(appendices.length)} ឧបសម្ព័ន្ធ)</span>
         </div>
         <button class="sidebar-mobile-close-btn" id="sidebarMobileCloseBtn" aria-label="បិទមាតិកា">
