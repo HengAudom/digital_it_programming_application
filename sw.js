@@ -10,7 +10,7 @@
  * Bump CACHE_VERSION after changing the shell file list OR replacing lesson images
  * (images are cache-first, so students would otherwise keep seeing old screenshots).
  */
-const CACHE_VERSION = 'webai-v3'; // IT Programming & AI
+const CACHE_VERSION = 'webai-v4'; // IT Programming & AI
 const SHELL_CACHE = `webai-shell-${CACHE_VERSION}`;
 const IMAGE_CACHE = `webai-images-${CACHE_VERSION}`;
 const FONT_CACHE = `webai-fonts-${CACHE_VERSION}`;

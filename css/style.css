@@ -7,7 +7,7 @@
      (Siemreap ships only a regular weight and its own digits, which made "2021" look un-bolded.) */
   --font-khmer: 'Work Sans', 'Khmer OS Siemreap', 'Siemreap', 'Kantumruy Pro', 'Leelawadee UI', 'Khmer UI', 'Khmer Sangam MN', 'Noto Sans Khmer', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-heading: 'Work Sans', 'Khmer OS Siemreap', 'Siemreap', 'Kantumruy Pro', 'Leelawadee UI', 'Khmer UI', 'Khmer Sangam MN', 'Noto Sans Khmer', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, Monaco, monospace;
+  --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, 'Khmer OS Siemreap', 'Siemreap', 'Kantumruy Pro', 'Noto Sans Khmer', monospace;
 
   --font-scale: 1;
   /* Adjustable scale factor: 0.92, 1, 1.15 */
@@ -160,6 +160,7 @@ body {
 }
 
 button, input, select, textarea {
+  font-family: inherit;
   touch-action: manipulation;
 }
 
@@ -2803,6 +2804,7 @@ button, input, select, textarea {
 .quiz-ans-toggle-btn {
   background: none;
   border: none;
+  font-family: inherit;
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--text-muted);
